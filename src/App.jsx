@@ -6,6 +6,7 @@ import {Sobre} from './pages/Sobre'
 import {Contato} from './pages/Contato'
 import { Painel } from './pages/Painel'
 import './App.css'
+import { Posts } from './pages/buscacep';
 
 function App() {
 
@@ -15,7 +16,8 @@ function App() {
       <div>
         <Painel />
         <Routes>
-          
+          <Route path="buscacep" element={<Posts />} />
+
             <Route path="/" element={<Home />} />
             <Route path="sobre" element={<Sobre />} />
             <Route path="contato" element={<Contato />} />

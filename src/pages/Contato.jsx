@@ -7,4 +7,4 @@ function Contato() {
   )
 }
 
-export { Contato }
+export { Contato };
